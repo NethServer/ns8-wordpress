@@ -15,7 +15,7 @@ repobase="${REPOBASE:-ghcr.io/nethserver}"
 
 #Create webtop-webapp container
 reponame="wordpress-app"
-container=$(buildah from docker.io/wordpress:7.2.0-php8.5-apache@sha256:a044a2cb23145a81e9d6e308865fe353ee1b46621feb23622a35cb64a6bb9382)
+container=$(buildah from docker.io/wordpress:7.2.0-php8.5-apache@sha256:3c32072a5633d6bb7ecaa3ed81f55c340c591523ea72622e53a1c8ab9b4f0f07)
 buildah run "${container}" /bin/sh <<'EOF'
 set -e
 docker-php-ext-install pdo_mysql
